@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    
+    <!-- Background with blur effect simulation -->
+    <solid android:color="@color/button_background" />
+    
+    <!-- Stroke for better definition -->
+    <stroke 
+        android:width="0.5dp"
+        android:color="@color/button_border" />
+    
+</shape>
